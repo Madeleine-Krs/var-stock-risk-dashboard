@@ -1,9 +1,16 @@
-import './App.css'
+import { Container, Typography, Button } from '@mui/material';
+import Dashboard from './components/Dashboard';
 
-export default function App() {
+function App() {
   return (
-    <main>
-      React ⚛️ + Vite ⚡ + Replit 🌀
-    </main>
-  )
+    <Container maxWidth="md" sx={{ mt: 4 }}>
+      <Typography variant="h4" gutterBottom>
+        📊 Stock Risk Dashboard (VaR)
+      </Typography>
+      <Dashboard />
+    </Container>
+  );
 }
+
+export default App;
+

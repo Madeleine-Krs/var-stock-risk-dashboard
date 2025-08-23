@@ -1,0 +1,20 @@
+[
+  {
+    "symbol": "AAPL",
+    "companyName": "Apple Inc.",
+    "valueAtRisk": 0.08,
+    "riskLevel": "Low"
+  },
+  {
+    "symbol": "TSLA",
+    "companyName": "Tesla Inc.",
+    "valueAtRisk": 0.21,
+    "riskLevel": "High"
+  },
+  {
+    "symbol": "GOOGL",
+    "companyName": "Alphabet Inc.",
+    "valueAtRisk": 0.13,
+    "riskLevel": "Medium"
+  }
+]
