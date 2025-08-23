@@ -7,6 +7,12 @@ const theme = createTheme({
       main: "#1976d2",
     },
   },
+  typography: {
+    fontFamily: [
+      'Inter',
+      'sans-serif',
+    ].join(','),
+  }
 });
 
 export default theme;
