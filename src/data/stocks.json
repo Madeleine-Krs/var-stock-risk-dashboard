@@ -59,5 +59,35 @@
     "companyName": "Visa Inc.",
     "valueAtRisk": 0.10,
     "riskLevel": "Low"
+  },
+  {
+    "symbol": "ORCL",
+    "companyName": "Oracle Corporation",
+    "valueAtRisk": 0.12,
+    "riskLevel": "Medium"
+  },
+  {
+    "symbol": "CRM",
+    "companyName": "Salesforce Inc.",
+    "valueAtRisk": 0.16,
+    "riskLevel": "Medium"
+  },
+  {
+    "symbol": "ADBE",
+    "companyName": "Adobe Inc.",
+    "valueAtRisk": 0.14,
+    "riskLevel": "Medium"
+  },
+  {
+    "symbol": "NFLX",
+    "companyName": "Netflix Inc.",
+    "valueAtRisk": 0.22,
+    "riskLevel": "High"
+  },
+  {
+    "symbol": "UBER",
+    "companyName": "Uber Technologies Inc.",
+    "valueAtRisk": 0.25,
+    "riskLevel": "High"
   }
 ]
