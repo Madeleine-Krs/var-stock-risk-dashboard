@@ -10,10 +10,10 @@ interface RiskCardProps {
 const RiskCard: React.FC<RiskCardProps> = ({ stock }) => {
   const getRiskColor = (riskLevel: string) => {
     switch (riskLevel) {
-      case 'Low': return 'success';
-      case 'Medium': return 'warning';
-      case 'High': return 'error';
-      default: return 'default';
+      case 'Low': return '#97DACF';
+      case 'Medium': return '#FFC44E';
+      case 'High': return '#FF4E22';
+      default: return '#9e9e9e';
     }
   };
 
@@ -31,8 +31,12 @@ const RiskCard: React.FC<RiskCardProps> = ({ stock }) => {
         </Typography>
         <Chip 
           label={stock.riskLevel} 
-          color={getRiskColor(stock.riskLevel)} 
           size="small"
+          sx={{
+            backgroundColor: getRiskColor(stock.riskLevel),
+            color: stock.riskLevel === 'Low' ? '#000' : '#fff',
+            fontWeight: 'bold'
+          }}
         />
       </CardContent>
     </Card>
