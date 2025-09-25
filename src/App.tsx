@@ -1,4 +1,6 @@
-import { Container, Typography, Button } from '@mui/material';
+
+import React from 'react';
+import { Container, Typography } from '@mui/material';
 import Dashboard from './components/Dashboard';
 
 function App() {
@@ -12,5 +14,4 @@ function App() {
   );
 }
 
-export default App;pp;
-
+export default App;
