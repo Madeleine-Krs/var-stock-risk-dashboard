@@ -22,5 +22,21 @@ externalPort = 80
 localPort = 5174
 externalPort = 3000
 
+[[ports]]
+localPort = 5175
+externalPort = 3001
+
 [agent]
 expertMode = true
+
+[workflows]
+runButton = "Run"
+
+[[workflows.workflow]]
+name = "Run"
+author = 35563141
+mode = "sequential"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "npm run dev"

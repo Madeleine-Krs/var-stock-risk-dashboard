@@ -1,27 +1,31 @@
+
 import React, { useState } from 'react';
-import data from '../data/stocks.json';
-import { Stock } from '../types/Stock';
+import { Grid, Box } from '@mui/material';
 import RiskCard from './RiskCard';
 import RiskFilter from './RiskFilter';
-import { Grid } from '@mui/material';
+import { Stock } from '../types/Stock';
+import stocksData from '../data/stocks.json';
 
 const Dashboard: React.FC = () => {
-  const [filter, setFilter] = useState<string | null>(null);
-  const stocks = data as Stock[];
-
-  const filtered = filter ? stocks.filter(s => s.riskLevel === filter) : stocks;
+  const [riskFilter, setRiskFilter] = useState<string | null>(null);
+  
+  const filteredStocks = stocksData.filter((stock: Stock) => 
+    riskFilter ? stock.riskLevel === riskFilter : true
+  );
 
   return (
-    <>
-      <RiskFilter value={filter} onChange={setFilter} />
-      <Grid container spacing={2} sx={{ mt: 2 }}>
-        {filtered.map((stock, i) => (
-          <Grid item xs={12} sm={6} md={4} key={i}>
+    <Box>
+      <Box sx={{ mb: 3 }}>
+        <RiskFilter value={riskFilter} onChange={setRiskFilter} />
+      </Box>
+      <Grid container spacing={3}>
+        {filteredStocks.map((stock: Stock) => (
+          <Grid item xs={12} md={6} lg={4} key={stock.symbol}>
             <RiskCard stock={stock} />
           </Grid>
         ))}
       </Grid>
-    </>
+    </Box>
   );
 };
 
