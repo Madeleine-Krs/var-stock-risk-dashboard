@@ -1,3 +1,4 @@
+
 [
   {
     "symbol": "AAPL",
@@ -16,5 +17,47 @@
     "companyName": "Alphabet Inc.",
     "valueAtRisk": 0.13,
     "riskLevel": "Medium"
+  },
+  {
+    "symbol": "NVDA",
+    "companyName": "NVIDIA Corporation",
+    "valueAtRisk": 0.24,
+    "riskLevel": "High"
+  },
+  {
+    "symbol": "MSFT",
+    "companyName": "Microsoft Corporation",
+    "valueAtRisk": 0.09,
+    "riskLevel": "Low"
+  },
+  {
+    "symbol": "AMZN",
+    "companyName": "Amazon.com Inc.",
+    "valueAtRisk": 0.15,
+    "riskLevel": "Medium"
+  },
+  {
+    "symbol": "META",
+    "companyName": "Meta Platforms Inc.",
+    "valueAtRisk": 0.18,
+    "riskLevel": "High"
+  },
+  {
+    "symbol": "JPM",
+    "companyName": "JPMorgan Chase & Co.",
+    "valueAtRisk": 0.11,
+    "riskLevel": "Medium"
+  },
+  {
+    "symbol": "JNJ",
+    "companyName": "Johnson & Johnson",
+    "valueAtRisk": 0.06,
+    "riskLevel": "Low"
+  },
+  {
+    "symbol": "V",
+    "companyName": "Visa Inc.",
+    "valueAtRisk": 0.10,
+    "riskLevel": "Low"
   }
 ]
