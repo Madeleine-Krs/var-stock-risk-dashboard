@@ -1,5 +1,5 @@
 import React from "react";
-import { Card, CardContent, Typography, Chip } from "@mui/material";
+import { Card, CardContent, Typography, Chip, Box} from "@mui/material";
 import { Stock } from "../types/Stock";
 
 interface RiskCardProps {
