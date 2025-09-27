@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import { Grid, Box } from '@mui/material';
+import { Grid2, Box } from '@mui/material';
 import RiskCard from './RiskCard';
 import RiskFilter from './RiskFilter';
 import { Stock } from '../types/Stock';
@@ -10,7 +10,7 @@ const Dashboard: React.FC = () => {
   const [riskFilter, setRiskFilter] = useState<string | null>(null);
   
   const filteredStocks = stocksData.filter((stock: Stock) => 
-    riskFilter ? stock.riskLevel === riskFilter : true
+    riskFilter && riskFilter !== ""? stock.riskLevel === riskFilter : true
   );
 
   return (
@@ -18,13 +18,13 @@ const Dashboard: React.FC = () => {
       <Box sx={{ mb: 3 }}>
         <RiskFilter value={riskFilter} onChange={setRiskFilter} />
       </Box>
-      <Grid container spacing={3}>
+      <Grid2 container spacing={3}>
         {filteredStocks.map((stock: Stock) => (
-          <Grid item xs={12} md={6} lg={4} key={stock.symbol}>
+          <Grid2 size={{ xs: 12, md: 6, lg: 4 }} key={stock.symbol}>
             <RiskCard stock={stock} />
-          </Grid>
+          </Grid2>
         ))}
-      </Grid>
+      </Grid2>
     </Box>
   );
 };
