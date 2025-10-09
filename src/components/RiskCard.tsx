@@ -23,8 +23,8 @@ const RiskCard: React.FC<RiskCardProps> = ({ stock }) => {
   return (
     <Card
       sx={{
-        height: "100%",
-        minHeight: 200,
+        height: 300,
+        width: 300,
         display: "flex",
         flexDirection: "column",
       }}
@@ -59,8 +59,13 @@ const RiskCard: React.FC<RiskCardProps> = ({ stock }) => {
             {stock.companyName}
           </Typography>
         </Box>
-        <Box sx={{ textAlign: "center", my: 2 }}>
-          <Typography variant="h4" color="primary">
+        <Box sx={{
+          flex: 1,
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center"
+        }}>
+          <Typography variant="h4" color= "primary">
             {(stock.valueAtRisk * 100).toFixed(1)}%
           </Typography>
         </Box>
